@@ -1,0 +1,100 @@
+/* Section headings */
+
+#overview .case-section__subtitle {
+    margin: 0 0 14px;
+
+    font-family: var(--font-ui);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+/* Project Overview */
+
+.case-overview__intro {
+    margin-bottom: clamp(35px, 5vw, 65px);
+}
+
+.case-overview__intro p {
+    margin: 0;
+}
+
+.case-overview__intro p + p {
+    margin-top: 22px;
+}
+
+/* Problem & Solution */
+
+.case-overview__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+    gap: clamp(25px, 4vw, 55px);
+
+    margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.case-overview__item {
+    min-width: 0;
+}
+
+.case-overview__item p {
+    margin: 0;
+}
+
+/* Body text */
+
+#overview p {
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+/* The Design Process */
+
+.case-overview__process {
+    margin: 0;
+}
+
+.case-study .case-overview__process-image {
+    display: block;
+
+    width: 80%;
+    max-width: 850px;
+    height: auto;
+
+    margin: 20px auto 0;
+
+    object-fit: contain;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .case-study .case-overview__process-image {
+        width: 90%;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .case-overview__intro {
+        margin-bottom: 35px;
+    }
+
+    .case-overview__grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+        margin-bottom: 40px;
+    }
+
+    .case-study .case-overview__process-image {
+        width: 100%;
+        margin-top: 16px;
+    }
+}

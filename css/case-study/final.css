@@ -1,0 +1,284 @@
+/* Section heading */
+
+#final .case-section__title {
+    font-family: var(--font-ui);
+    color: var(--color-primary);
+}
+
+/* Final layout — Fiteo */
+
+.case-final__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+
+    align-items: center;
+
+    gap: clamp(30px, 5vw, 70px);
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+}
+
+/* Final visual */
+
+.case-final__visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: clamp(18px, 3vw, 30px);
+}
+
+/* Phone mockup */
+
+.case-study .case-final__mockup {
+    display: block;
+
+    width: 80%;
+    max-width: 250px;
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* Prototype button */
+
+.case-final__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px 20px;
+
+    border-radius: var(--radius-pill);
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    font-family: var(--font-body);
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+.case-final__button:hover {
+    background-color: var(--color-primary-hover);
+    transform: translateY(-2px);
+}
+
+.case-final__button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* Reflection */
+
+.case-final__reflection {
+    min-width: 0;
+}
+
+.case-final__reflection .case-section__subtitle {
+    margin: 0 0 16px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+.case-final__reflection p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.case-final__reflection p + p {
+    margin-top: 22px;
+}
+
+/* Lâl Lokum — Final */
+
+/* Reflection layout */
+
+.lal-final__reflection {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+
+    align-items: center;
+
+    gap: clamp(25px, 4vw, 60px);
+
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Laptop mockup */
+
+.case-study .lal-final__mockup {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* Reflection content */
+
+.lal-final__content {
+    min-width: 0;
+}
+
+.lal-final__content .case-section__subtitle {
+    margin: 0 0 18px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+.lal-final__content p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+/* Reflection paragraph spacing */
+
+.lal-final__content p + p {
+    margin-top: 22px;
+}
+
+/* Final design button */
+
+.lal-final__actions {
+    display: flex;
+    justify-content: center;
+
+    margin-top: clamp(35px, 5vw, 60px);
+}
+
+.lal-final__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 26px;
+
+    background-color: var(--color-primary);
+    color: var(--color-paper);
+
+    border-radius: var(--radius-pill, 999px);
+
+    font-family: var(--font-heading);
+    font-size: clamp(1rem, 1.3vw, 1.15rem);
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease;
+}
+
+.lal-final__button:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.lal-final__button:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .case-final__grid {
+        gap: 35px;
+    }
+
+    .case-study .case-final__mockup {
+        width: 90%;
+        max-width: 220px;
+    }
+
+    .lal-final__reflection {
+        gap: 30px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    /* Fiteo */
+
+    .case-final__grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .case-study .case-final__mockup {
+        width: 65%;
+        max-width: 200px;
+    }
+
+    .case-final__visual {
+        gap: 20px;
+    }
+
+    .case-final__reflection p + p {
+        margin-top: 18px;
+    }
+
+    /* Lâl Lokum */
+
+    .lal-final__reflection {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .case-study .lal-final__mockup {
+        width: 90%;
+        max-width: 450px;
+
+        margin-inline: auto;
+    }
+
+    .lal-final__content p + p {
+        margin-top: 18px;
+    }
+
+    .lal-final__actions {
+        margin-top: 35px;
+    }
+
+}
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+
+    .case-study .case-final__mockup {
+        width: 60%;
+        max-width: 180px;
+    }
+
+}

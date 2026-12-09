@@ -1,0 +1,53 @@
+:root {
+    /* Colors */
+    --color-background: #EBE1D6;
+    --color-paper: #F3E9DB;
+    --color-footer: #6A320B;
+    --color-primary: #69330D;
+    --color-primary-hover: #502609;
+
+    --color-text: #171411;
+    --color-text-secondary: #6F6257;
+    --color-white: #FFFFFF;
+
+    /* Typography */
+    --font-heading: "Fraunces", Georgia, serif;
+    --font-body: "Fraunces", Georgia, serif;
+    --font-ui: "Space Grotesk", Arial, sans-serif;
+
+    --font-size-hero: clamp(2.5rem, 6vw, 5rem);
+    --font-size-h1: clamp(2rem, 4vw, 3.5rem);
+    --font-size-h2: clamp(1.75rem, 3vw, 2.5rem);
+    --font-size-h3: clamp(1.25rem, 2vw, 1.75rem);
+    --font-size-body: clamp(1rem, 1.5vw, 1.375rem);
+    --font-size-small: 0.875rem;
+
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --space-2xl: 4rem;
+    --space-3xl: 6rem;
+
+    /* Layout */
+    --container-width: 1440px;
+    --container-padding: clamp(20px, 10.5vw, 200px);
+    --section-spacing: clamp(3rem, 8vw, 7rem);
+
+    /* Border Radius */
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 24px;
+    --radius-pill: 999px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-normal: 300ms ease;
+
+    /* Layers */
+    --z-decoration: 1;
+    --z-content: 2;
+    --z-navbar: 100;
+}

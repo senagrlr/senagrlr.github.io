@@ -1,0 +1,122 @@
+/* Section headings */
+
+#prototype .case-section__title {
+    font-family: var(--font-ui);
+    color: var(--color-primary);
+}
+
+#prototype .case-section__subtitle {
+    margin: 0 0 14px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+/* Prototype sections */
+
+.case-prototype__block {
+    margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.case-prototype__block:last-child {
+    margin-bottom: 0;
+}
+
+/* Body text */
+
+.case-prototype__block p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.case-prototype__block p + p {
+    margin-top: 22px;
+}
+
+/* Shared image styles */
+
+.case-study .case-prototype__image {
+    display: block;
+
+    height: auto;
+
+    margin: clamp(25px, 4vw, 50px) auto 0;
+
+    object-fit: contain;
+}
+
+/* Application screens — Fiteo */
+
+.case-study .case-prototype__image--screens {
+    width: 85%;
+    max-width: 900px;
+}
+
+/* Responsive website screens — Lâl Lokum */
+
+.case-study .case-prototype__image--responsive {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Style Guide */
+
+.case-study .case-prototype__image--style-guide {
+    width: 80%;
+    max-width: 800px;
+}
+
+/* Lâl Lokum — Style Guide */
+
+.case-study--lal-lokum .case-prototype__image--style-guide {
+    width: 85%;
+    max-width: 950px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .case-study .case-prototype__image--screens {
+        width: 90%;
+    }
+
+    .case-study .case-prototype__image--style-guide {
+        width: 85%;
+    }
+
+    .case-study .case-prototype__image--responsive {
+        width: 100%;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .case-prototype__block {
+        margin-bottom: 40px;
+    }
+
+    .case-prototype__block p + p {
+        margin-top: 18px;
+    }
+
+    .case-study .case-prototype__image {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+    .case-study--lal-lokum .case-prototype__image--style-guide {
+        width: 100%;
+    }
+
+}

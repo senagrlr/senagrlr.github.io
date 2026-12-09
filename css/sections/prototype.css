@@ -1,0 +1,235 @@
+/* Section headings */
+
+#prototype .case-section__title {
+    font-family: var(--font-ui);
+    color: var(--color-primary);
+}
+
+#prototype .case-section__subtitle {
+    margin: 0 0 14px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+/* Prototype sections */
+
+.case-prototype__block {
+    margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.case-prototype__block:last-child {
+    margin-bottom: 0;
+}
+
+/* Body text */
+
+.case-prototype__block p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.case-prototype__block p + p {
+    margin-top: 22px;
+}
+
+/* Shared image styles */
+
+.case-study .case-prototype__image {
+    display: block;
+
+    height: auto;
+
+    margin: clamp(25px, 4vw, 50px) auto 0;
+
+    object-fit: contain;
+}
+
+/* Application screens */
+
+.case-study .case-prototype__image--screens {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Style Guide */
+
+.case-study .case-prototype__image--style-guide {
+    width: 90%;
+    max-width: 950px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .case-study .case-prototype__image--style-guide {
+        width: 95%;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .case-prototype__block {
+        margin-bottom: 40px;
+    }
+
+    .case-prototype__block p + p {
+        margin-top: 18px;
+    }
+
+    .case-study .case-prototype__image {
+        width: 100%;
+        margin-top: 25px;
+    }
+
+}
+
+/* Lâl Lokum — Prototype */
+
+.case-study--lal-lokum .case-prototype__block {
+    margin-bottom: clamp(40px, 6vw, 80px);
+}
+
+.case-study--lal-lokum .case-prototype__block:last-child {
+    margin-bottom: 0;
+}
+
+.case-study--lal-lokum .case-prototype__block p {
+    margin: 0;
+}
+
+.case-study--lal-lokum .case-prototype__block p + p {
+    margin-top: 18px;
+}
+
+/* Responsive device showcase */
+
+.case-study--lal-lokum .case-prototype__device-showcase {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 52fr)
+        minmax(0, 30fr)
+        minmax(0, 18fr);
+
+    align-items: stretch;
+
+    gap: clamp(15px, 2.5vw, 35px);
+
+    padding: clamp(20px, 3vw, 40px);
+
+    margin-top: clamp(25px, 4vw, 50px);
+
+    background-color: #D7CBBB;
+
+    border-radius: 24px;
+}
+
+/* Individual device groups */
+
+.case-study--lal-lokum .case-prototype__device {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    min-width: 0;
+    margin: 0;
+
+    gap: 25px;
+}
+
+.case-study--lal-lokum .case-prototype__device img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* Device labels */
+
+.case-study--lal-lokum .case-prototype__device figcaption {
+    margin-top: auto;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1rem, 1.5vw, 1.3rem);
+    font-weight: 700;
+
+    text-align: center;
+    color: var(--color-primary);
+}
+
+/* Style guide */
+
+.case-study--lal-lokum .case-prototype__style-guide {
+    display: block;
+
+    width: 85%;
+    max-width: 950px;
+    height: auto;
+
+    margin: clamp(30px, 5vw, 65px) auto 0;
+
+    object-fit: contain;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .case-study--lal-lokum .case-prototype__device-showcase {
+        gap: 20px;
+        padding: 25px;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .case-study--lal-lokum .case-prototype__device-showcase {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+        padding: 20px;
+
+        border-radius: 18px;
+    }
+
+    .case-study--lal-lokum .case-prototype__device {
+        gap: 15px;
+    }
+
+    .case-study--lal-lokum .case-prototype__device:nth-child(1) {
+        width: 100%;
+    }
+
+    .case-study--lal-lokum .case-prototype__device:nth-child(2) {
+        width: 80%;
+        margin-inline: auto;
+    }
+
+    .case-study--lal-lokum .case-prototype__device:nth-child(3) {
+        width: 60%;
+        margin-inline: auto;
+    }
+
+    .case-study--lal-lokum .case-prototype__style-guide {
+        width: 100%;
+    }
+
+}

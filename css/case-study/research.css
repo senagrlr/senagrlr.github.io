@@ -1,0 +1,316 @@
+/* Section headings */
+
+#empathize .case-section__title {
+    font-family: var(--font-ui);
+    color: var(--color-primary);
+}
+
+#empathize .case-section__subtitle {
+    margin: 0 0 14px;
+
+    font-family: var(--font-ui);
+    font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+/* Research sections */
+
+.case-research__block {
+    margin-bottom: clamp(35px, 5vw, 65px);
+}
+
+.case-research__block:last-child {
+    margin-bottom: 0;
+}
+
+.case-research__block p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.case-research__block p + p {
+    margin-top: 20px;
+}
+
+/* Key Takeaways */
+
+.case-research__takeaways {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(16px, 2vw, 24px);
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+.case-research__takeaways li {
+    position: relative;
+    padding-left: 26px;
+}
+
+.case-research__takeaways li::before {
+    content: "✓";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    font-family: var(--font-ui);
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+/* Interview speech bubbles */
+
+.case-research__insights {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(25px, 4vw, 45px);
+
+    margin-top: clamp(35px, 5vw, 60px);
+    padding-inline: 16px;
+}
+
+.case-research__insight {
+    position: relative;
+    box-sizing: border-box;
+
+    width: 55%;
+    max-width: 600px;
+
+    margin: 0;
+    padding: clamp(20px, 3vw, 35px);
+
+    border-radius: 20px;
+}
+
+.case-research__insight p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.45;
+}
+
+/* Interview participant names */
+
+.case-research__insight cite {
+    display: block;
+
+    margin-top: 14px;
+
+    font-family: var(--font-body);
+    font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+    font-weight: 700;
+    font-style: italic;
+
+    text-align: right;
+}
+
+/* Left speech bubble */
+
+.case-research__insight--left {
+    align-self: flex-start;
+    background-color: #CBBBAE;
+}
+
+/* Right speech bubble */
+
+.case-research__insight--right {
+    align-self: flex-end;
+    background-color: #D6DDB8;
+}
+
+/* Speech bubble tails */
+
+.case-research__insight::after {
+    content: "";
+
+    position: absolute;
+
+    width: 0;
+    height: 0;
+
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+}
+
+.case-research__insight--left::after {
+    bottom: 22px;
+    left: -15px;
+
+    border-right: 16px solid #CBBBAE;
+}
+
+.case-research__insight--right::after {
+    top: 22px;
+    right: -15px;
+
+    border-left: 16px solid #D6DDB8;
+}
+
+/* Competitor applications */
+
+.case-research__competitors {
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    gap: clamp(25px, 4vw, 50px);
+
+    margin-top: clamp(35px, 5vw, 60px);
+    margin-bottom: clamp(30px, 4vw, 50px);
+}
+
+.case-research__competitor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 0;
+}
+
+.case-research__competitor .case-research__competitor-image {
+    display: block;
+
+    width: clamp(65px, 7vw, 95px);
+    height: clamp(65px, 7vw, 95px);
+
+    object-fit: contain;
+}
+
+.case-research__competitor figcaption {
+    font-family: var(--font-body);
+    font-size: clamp(0.75rem, 1vw, 0.95rem);
+    font-weight: 700;
+
+    text-align: center;
+    color: var(--color-text);
+}
+
+/* Strengths & Challenges */
+
+.case-research__comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: start;
+
+    gap: clamp(25px, 4vw, 55px);
+}
+
+.case-research__comparison article {
+    min-width: 0;
+}
+
+/* Serif headings */
+
+.case-research__comparison h4,
+.case-research__opportunities-title {
+    margin: 0 0 12px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 2vw, 1.7rem);
+    font-weight: 700;
+    line-height: 1.25;
+
+    color: var(--color-text);
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .case-research__insight {
+        width: 65%;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .case-research__block {
+        margin-bottom: 35px;
+    }
+
+    .case-research__insights {
+        gap: 25px;
+        padding-inline: 12px;
+    }
+
+    .case-research__insight {
+        width: 85%;
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    .case-research__insight::after {
+        border-top-width: 9px;
+        border-bottom-width: 9px;
+    }
+
+    .case-research__insight--left::after {
+        left: -11px;
+        border-right-width: 12px;
+    }
+
+    .case-research__insight--right::after {
+        right: -11px;
+        border-left-width: 12px;
+    }
+
+    .case-research__competitors {
+        gap: 24px;
+    }
+
+    .case-research__comparison {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+}
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+
+    .case-research__insight {
+        width: 92%;
+        padding: 16px;
+    }
+
+    .case-research__competitors {
+        gap: 18px;
+    }
+
+    .case-research__competitor .case-research__competitor-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .case-research__competitor figcaption {
+        font-size: 0.75rem;
+    }
+
+}

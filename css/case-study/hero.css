@@ -1,0 +1,136 @@
+/* Hero layout */
+
+.case-hero {
+    background-color: var(--color-background);
+}
+
+.case-hero__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: clamp(30px, 5vw, 65px);
+    padding-bottom: clamp(45px, 6vw, 90px);
+}
+
+/* Heading */
+
+.case-hero__heading {
+    text-align: center;
+}
+
+.case-hero__title {
+    margin: 0 0 10px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(2.75rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+
+    color: var(--color-text);
+}
+
+.case-hero__tag {
+    display: inline-block;
+
+    padding: 5px 16px;
+    border-radius: var(--radius-pill);
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    font-family: var(--font-ui);
+    font-size: clamp(0.75rem, 1vw, 0.95rem);
+}
+
+/* Mockup */
+
+.case-study .case-hero__mockup {
+    width: 60%;
+    max-width: 680px;
+    height: auto;
+
+    margin: clamp(20px, 3vw, 40px) 0;
+
+    object-fit: contain;
+}
+
+/* Project information */
+
+.case-hero__metadata {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: start;
+    justify-items: center;
+
+    width: 100%;
+    gap: clamp(20px, 3vw, 40px);
+}
+
+.case-hero__meta-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    min-width: 0;
+
+    text-align: center;
+}
+
+.case-hero__meta-item h2 {
+    margin: 0 0 8px;
+
+    font-family: var(--font-ui);
+    font-size: clamp(1.25rem, 2vw, 1.75rem);
+    font-weight: 700;
+
+    text-align: center;
+    color: var(--color-text);
+}
+
+.case-hero__meta-item p {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.4;
+
+    text-align: center;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .case-study .case-hero__mockup {
+        width: 75%;
+        max-width: 580px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .case-study .case-hero__mockup {
+        width: 95%;
+        max-width: 450px;
+    }
+
+    .case-hero__metadata {
+        gap: 20px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 600px) {
+    .case-hero__metadata {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .case-study .case-hero__mockup {
+        width: 100%;
+    }
+}

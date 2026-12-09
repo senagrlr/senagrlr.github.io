@@ -1,0 +1,105 @@
+/* Shared paper divider */
+
+.paper-divider {
+    position: absolute;
+    left: 0;
+
+    width: 100%;
+
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Hero transition */
+
+.paper-divider--hero {
+    bottom: -2px;
+
+    height: clamp(70px, 12vw, 220px);
+
+    background-image: url("../../assets/dividers/paper-light.png");
+}
+
+/* Shared section transitions */
+
+.paper-divider--project,
+.paper-divider--about,
+.paper-divider--case,
+.paper-divider--footer {
+    --divider-height: clamp(24px, 4.5vw, 90px);
+
+    top: calc(-1 * var(--divider-height) + 2px);
+    bottom: auto;
+
+    height: var(--divider-height);
+}
+
+/* Light paper */
+
+.project--paper .paper-divider--project,
+.case-section--paper .paper-divider--case,
+.paper-divider--about {
+    background-image: url("../../assets/dividers/paper-light.png");
+}
+
+/* Beige paper */
+
+.project--background .paper-divider--project,
+.case-section--background .paper-divider--case {
+    background-image: url("../../assets/dividers/paper-beige.png");
+}
+
+/* Footer transition */
+
+.paper-divider--footer {
+    background-image: url("../../assets/dividers/paper-brown.png");
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .paper-divider--hero {
+        height: 120px;
+    }
+
+    .paper-divider--project,
+    .paper-divider--about,
+    .paper-divider--case,
+    .paper-divider--footer {
+        --divider-height: 46px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+    .paper-divider--hero {
+        height: 70px;
+    }
+
+    .paper-divider--project,
+    .paper-divider--about,
+    .paper-divider--case,
+    .paper-divider--footer {
+        --divider-height: 32px;
+    }
+}
+
+/* Small mobile */
+
+@media (max-width: 380px) {
+    .paper-divider--hero {
+        height: 50px;
+    }
+
+    .paper-divider--project,
+    .paper-divider--about,
+    .paper-divider--case,
+    .paper-divider--footer {
+        --divider-height: 24px;
+    }
+}

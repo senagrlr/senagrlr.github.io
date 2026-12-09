@@ -1,0 +1,198 @@
+/* Modal scroll lock */
+
+body.modal-open {
+    overflow: hidden;
+}
+
+/* Modal container */
+
+.project-modal {
+    position: fixed;
+
+    inset: 0;
+
+    width: calc(100% - 40px);
+    max-width: 460px;
+
+    max-height: calc(100% - 40px);
+
+    margin: auto;
+    padding: 0;
+
+    background-color: var(--color-paper);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-paper-edge);
+    border-radius: var(--radius-lg);
+
+    box-shadow: 0 15px 60px rgba(50, 30, 15, 0.18);
+
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* Background overlay */
+
+.project-modal::backdrop {
+    background-color: rgba(35, 25, 18, 0.45);
+
+    backdrop-filter: blur(4px);
+}
+
+/* Modal content */
+
+.project-modal__content {
+    position: relative;
+
+    padding: 50px 35px 35px;
+
+    text-align: center;
+}
+
+/* Close button */
+
+.project-modal__close {
+    position: absolute;
+
+    top: 12px;
+    right: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    font-family: var(--font-ui);
+    font-size: 28px;
+    line-height: 1;
+
+    color: var(--color-primary);
+
+    cursor: pointer;
+}
+
+/* Modal title */
+
+.project-modal__title {
+    margin: 0 0 12px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-weight: 700;
+
+    color: var(--color-primary);
+}
+
+/* Modal description */
+
+.project-modal__description {
+    margin: 0;
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.5;
+
+    color: var(--color-text-secondary);
+}
+
+/* Modal actions */
+
+.project-modal__actions {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    margin-top: 30px;
+}
+
+/* Modal buttons */
+
+.project-modal__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 48px;
+
+    padding: 12px 20px;
+
+    background-color: var(--color-primary);
+    color: var(--color-white);
+
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius-pill);
+
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-sizing: border-box;
+
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+.project-modal__button:hover:not(:disabled) {
+    background-color: var(--color-primary-hover);
+    color: var(--color-white);
+}
+
+/* Outline button */
+
+.project-modal__button--outline {
+    background-color: transparent;
+    color: var(--color-primary);
+}
+
+/* Disabled button */
+
+.project-modal__button:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+/* Keyboard accessibility */
+
+.project-modal__button:focus-visible,
+.project-modal__close:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 4px;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .project-modal {
+        width: calc(100% - 32px);
+        border-radius: 18px;
+    }
+
+    .project-modal__content {
+        padding: 45px 20px 25px;
+    }
+
+    .project-modal__actions {
+        margin-top: 25px;
+        gap: 12px;
+    }
+
+    .project-modal__button {
+        font-size: 0.95rem;
+    }
+
+}
